@@ -1,0 +1,15 @@
+export interface UserData {
+    login: string;
+    lastName: string;
+    firstName: string;
+}
+
+export interface UserProfile extends UserData {
+    role: string[];
+}
+
+export interface UserRegister extends UserData {
+    password: string;
+}
+
+export type UserUpdate = Omit<UserData, 'login'>;
