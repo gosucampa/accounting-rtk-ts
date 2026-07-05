@@ -5,7 +5,7 @@ export interface UserData {
 }
 
 export interface UserProfile extends UserData {
-    role: string[];
+    roles: string[];
 }
 
 export interface UserRegister extends UserData {
