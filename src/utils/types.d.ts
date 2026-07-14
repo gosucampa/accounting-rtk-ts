@@ -1,7 +1,7 @@
 export interface UserData {
     login: string;
-    lastName: string;
     firstName: string;
+    lastName: string;
 }
 
 export interface UserProfile extends UserData {
